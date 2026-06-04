@@ -1,0 +1,10 @@
+{
+  "name": "SheharFix",
+  "description": "Smart Governance AI Platform for auto-classifying, deduplicating, and routing city-wide citizen complaints to municipal departments.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

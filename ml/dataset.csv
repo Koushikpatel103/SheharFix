@@ -1,0 +1,25 @@
+text,department,severity
+"pothole on indiranagar 100 feet road is deep and causing bike tires to warp and slide.",Roads,75
+"huge asphalt crack and surface disintegration makes driving past post office completely uneven.",Roads,50
+"excavation left unfilled with soil piles by private plumbers blocks water flowing correctly.",Roads,45
+"leakage in drinking water steel pipe line overflows onto pedestrian lane wasting gallons of resource.",Water,82
+"drain supply pipeline burst flooding apartment basements on block 4 with foul smelling residue.",Water,90
+"tap water running extremely muddy brown and yellow containing clay minerals for three days straight.",Water,65
+"transformer sparking heavily near school block during evening windy spell with loud cracking sounds.",Electricity,95
+"low hanging active electrical cables overhead are swinging low enough to touch truck tops.",Electricity,88
+"power line fuse blew out leaving six commercial shops completely in dark with hum noise.",Electricity,55
+"garbage mountain piling in public playground park overflowing with toxic household organic rotting wet debris.",Sanitation,72
+"uncleaned municipal dumpster left unemptied for several weeks attracting aggressive dog packs.",Sanitation,60
+"dirty waste sorting pile left open on major roadway lane giving horrible smell to pedestrians.",Sanitation,68
+"drainage sewer block causes dirty black water to backflow into public pavements and washrooms.",Drainage,85
+"manhole lid cover cracked open on central reservation lane and is deeply hazardous.",Drainage,92
+"stagnant gutter sludge blocks rain runoff channels creating water logging within 10 minutes of drizzle.",Drainage,70
+"traffic signals on crossover junction not switching stayed on green causing massive bottleneck gridlock.",Traffic,60
+"unauthorized double commercial parking blocking double lanes on busy grocery street block.",Traffic,45
+"one way rules ignored near underpass with two-wheelers regularly driving opposite lane dangerous speed.",Traffic,58
+"rowdy gangs drinking alcohol next to women's shelter hostel in dark lane with no guard patrols.",Public Safety,75
+"graffiti and window paneling vandalized at local primary health clinic over weekend cycle.",Public Safety,42
+"dark alleys lacking functional lighting are hubs for mugging incidents near construction site.",Public Safety,70
+"street light bulbs have both blown out leaving entire school block road in pin drop dark.",Streetlights,62
+"cracked light pole shaking violently whenever heavy steel containers drive past standard road.",Streetlights,75
+"lighting levels on high speed avenue are extremely dim and can trigger pedestrian road accidents.",Streetlights,50
